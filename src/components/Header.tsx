@@ -68,7 +68,7 @@ export function Header() {
               Products
             </Button>
           </Link>
-          <Link to="/products/1">
+          <Link to="/products/$productId" params={{ productId: "1" }}>
             <Button variant="ghost" size="sm" className="hidden lg:inline-flex">
               RFQ
             </Button>
@@ -115,7 +115,7 @@ export function Header() {
           </div>
           <div className="flex flex-col gap-1">
             <Link to="/products" className="px-3 py-2 text-sm hover:bg-secondary rounded-md" onClick={() => setMobileOpen(false)}>Products</Link>
-            <Link to="/products/1" className="px-3 py-2 text-sm hover:bg-secondary rounded-md" onClick={() => setMobileOpen(false)}>RFQ</Link>
+            <Link to="/products/$productId" params={{ productId: "1" }} className="px-3 py-2 text-sm hover:bg-secondary rounded-md" onClick={() => setMobileOpen(false)}>RFQ</Link>
             {categories.map((cat) => (
               <Link key={cat} to="/products" className="px-3 py-2 text-sm text-muted-foreground hover:bg-secondary rounded-md" onClick={() => setMobileOpen(false)}>{cat}</Link>
             ))}
