@@ -35,10 +35,12 @@ export const Route = createRootRoute({
       { name: "description", content: "Connect with verified suppliers worldwide for bulk purchasing and product sourcing." },
       { name: "author", content: "TradeHub" },
       { property: "og:title", content: "TradeHub — Global B2B Marketplace" },
-      { property: "og:description", content: "Connect with verified suppliers worldwide." },
+      { property: "og:description", content: "Connect with verified suppliers worldwide for bulk purchasing and product sourcing." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
       { name: "twitter:site", content: "@Lovable" },
+      { name: "twitter:title", content: "TradeHub — Global B2B Marketplace" },
+      { name: "twitter:description", content: "Connect with verified suppliers worldwide for bulk purchasing and product sourcing." },
     ],
     links: [
       {
